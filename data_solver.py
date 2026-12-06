@@ -34,6 +34,8 @@ def read_data(file_name):
     # ---------- Sheet "Sites": x, y, fixed cost, capacity ----------
     sheet = workbook["Sites"]
     start = find_problem_row(sheet, PROBLEM_LABEL)
+    if start == -1:
+        raise ValueError(PROBLEM_LABEL + " not found in sheet " + sheet.title)
     site_x = []
     site_y = []
     fixed_cost = []
@@ -50,6 +52,8 @@ def read_data(file_name):
     # ---------- Sheet "Customers": x, y, demand of every district ----------
     sheet = workbook["Customers"]
     start = find_problem_row(sheet, PROBLEM_LABEL)
+    if start == -1:
+        raise ValueError(PROBLEM_LABEL + " not found in sheet " + sheet.title)
     zone_x = []
     zone_y = []
     demand = []
@@ -64,6 +68,8 @@ def read_data(file_name):
     # ---------- Sheet "Distances": distance[site][zone] in km ----------
     sheet = workbook["Distances"]
     start = find_problem_row(sheet, PROBLEM_LABEL)
+    if start == -1:
+        raise ValueError(PROBLEM_LABEL + " not found in sheet " + sheet.title)
     distance = []
     for i in range(num_sites):
         row = start + 2 + i             # one row per site (S1, S2, ...)
