@@ -1,0 +1,2 @@
+status,best_cost,lower_bound,gap_percent,run_time_s,open_sites
+Optimal,761795.6,761795.6,0.0,0.05,"[7, 10, 14, 18, 19, 21, 25]"
