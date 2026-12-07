@@ -1,3 +1,3 @@
 method,best,average,worst,std_dev,average_time_s,gap_best_percent,gap_average_percent,gap_worst_percent,runs_reaching_reference,feasible_runs,number_of_runs,reference_value,reference_source
-GA,763204.0,764314.1,766246.8,1106.4,2.225,0.1849,0.3306,0.5843,0,20,20,761795.6,optimal value proved by the solver
-Reactive GRASP,761795.6,763611.78,775714.8,4063.49,2.539,0.0,0.2384,1.8272,15,20,20,761795.6,optimal value proved by the solver
+GA,763204.0,764314.1,766246.8,1106.4,2.169,0.1849,0.3306,0.5843,0,20,20,761795.6,optimal value proved by the solver
+Reactive GRASP,761795.6,763611.78,775714.8,4063.49,2.458,0.0,0.2384,1.8272,15,20,20,761795.6,optimal value proved by the solver
