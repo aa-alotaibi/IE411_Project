@@ -295,16 +295,16 @@ def local_search(data, assignment, order):
 
 
 # ---------------------------------------------------------------------
-# Reactive alpha update: p_k = q_k / sum(q), q_k = (f* / A_k) ^ 8
+# Reactive alpha update: p_k = q_k / sum(q), q_k = (f* / A_k) ^ power  (power = 8 in the table)
 # A_k = average cost of the solutions built with alpha value k
 # ---------------------------------------------------------------------
-def update_alpha_probabilities(best_cost, sum_cost, times_used):
+def update_alpha_probabilities(best_cost, sum_cost, times_used, power):
     q = []
     total_q = 0.0
     for k in range(len(ALPHA_VALUES)):
         if times_used[k] > 0:
             average = sum_cost[k] / times_used[k]
-            value = (best_cost / average) ** POWER
+            value = (best_cost / average) ** power
         else:
             value = 1.0          # assumption: a value never used keeps the maximum weight
         q.append(value)
@@ -332,7 +332,7 @@ def open_sites_of(data, assignment):
 # Main Reactive GRASP loop
 # ---------------------------------------------------------------------
 def run_grasp(data, max_iterations=MAX_ITERATIONS, no_improve_limit=NO_IMPROVE_LIMIT,
-              seed=None, show=True):
+              update_every=UPDATE_EVERY, power=POWER, seed=None, show=True):
     if seed is not None:
         random.seed(seed)
     start_time = time.time()
@@ -391,8 +391,8 @@ def run_grasp(data, max_iterations=MAX_ITERATIONS, no_improve_limit=NO_IMPROVE_L
             print("Iteration", iteration, "(alpha =", alpha, ") -> new best cost",
                   round(best_cost, 2), "| open sites", open_sites_of(data, assignment))
 
-        if iteration % UPDATE_EVERY == 0:
-            probabilities = update_alpha_probabilities(best_cost, sum_cost, times_used)
+        if iteration % update_every == 0:
+            probabilities = update_alpha_probabilities(best_cost, sum_cost, times_used, power)
 
         if no_improve >= no_improve_limit:
             break

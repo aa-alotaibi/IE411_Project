@@ -146,9 +146,9 @@ def two_point_crossover(parent1, parent2):
 # ---------------------------------------------------------------------
 # Mutation: flip every gene with probability 0.04 (open <-> close)
 # ---------------------------------------------------------------------
-def mutate(chromosome):
+def mutate(chromosome, mutation_rate):
     for i in range(len(chromosome)):
-        if random.random() < MUTATION_RATE:
+        if random.random() < mutation_rate:
             chromosome[i] = 1 - chromosome[i]
     return chromosome
 
@@ -165,7 +165,7 @@ def copy_list(values):
 # Returns the best solution and the table of all generations
 # ---------------------------------------------------------------------
 def run_ga(data, population_size=POPULATION_SIZE, num_generations=NUM_GENERATIONS,
-           crossover_rate=CROSSOVER_RATE, seed=None, show=True):
+           crossover_rate=CROSSOVER_RATE, mutation_rate=MUTATION_RATE, seed=None, show=True):
     if seed is not None:
         random.seed(seed)
     start_time = time.time()
@@ -258,9 +258,9 @@ def run_ga(data, population_size=POPULATION_SIZE, num_generations=NUM_GENERATION
             else:
                 child1 = copy_list(parent1)
                 child2 = copy_list(parent2)
-            new_population.append(mutate(child1))
+            new_population.append(mutate(child1, mutation_rate))
             if len(new_population) < population_size:
-                new_population.append(mutate(child2))
+                new_population.append(mutate(child2, mutation_rate))
 
         population = new_population
 
