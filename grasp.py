@@ -8,6 +8,7 @@
 #   A site is open if at least one district is assigned to it.
 # =====================================================================
 
+import os
 import random
 import time
 import csv
@@ -442,5 +443,7 @@ if __name__ == "__main__":
         rounded_probs.append(round(result["final_probabilities"][k], 3))
     print("Final alpha probs   :", rounded_probs)
     print("Run time (s)        :", round(result["run_time"], 2))
+    if not os.path.isdir("results"):
+        os.mkdir("results")               # create the results folder if it is missing
     save_history_csv(result["history"], "results/grasp_iterations.csv")
     print("Iteration table saved to results/grasp_iterations.csv")

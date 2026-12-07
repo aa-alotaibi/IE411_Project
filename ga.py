@@ -7,6 +7,7 @@
 #   chromosome[i] = 0  -> site i is closed
 # =====================================================================
 
+import os
 import random
 import time
 import csv
@@ -306,5 +307,7 @@ if __name__ == "__main__":
     print("Best total cost :", round(result["best_cost"], 2))
     print("Unassigned      :", result["unassigned"])
     print("Run time (s)    :", round(result["run_time"], 2))
+    if not os.path.isdir("results"):
+        os.mkdir("results")               # create the results folder if it is missing
     save_history_csv(result["history"], "results/ga_iterations.csv")
     print("Iteration table saved to results/ga_iterations.csv")

@@ -116,6 +116,8 @@ def total_cost(data, assignment):
     transport = 0.0
     for j in range(data["num_zones"]):
         i = assignment[j]
+        if i < 0:
+            raise ValueError("District " + str(j + 1) + " is not assigned to any site")
         is_open[i] = True
         transport = transport + transport_cost(data, i, j)
 
@@ -136,6 +138,8 @@ def site_loads(data, assignment):
         load.append(0.0)
     for j in range(data["num_zones"]):
         i = assignment[j]
+        if i < 0:
+            raise ValueError("District " + str(j + 1) + " is not assigned to any site")
         load[i] = load[i] + data["demand"][j]
     return load
 
