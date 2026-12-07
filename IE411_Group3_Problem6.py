@@ -199,11 +199,6 @@ def capacity_excess(data, assignment):
     return excess
 
 
-# ---------------------------------------------------------------------
-# Quick test: runs only when this file is run directly
-# ---------------------------------------------------------------------
-
-
 # =====================================================================
 # SECTION 2: GENETIC ALGORITHM (GA)
 # =====================================================================
@@ -481,11 +476,6 @@ def save_ga_history_csv(history, file_name):
         writer.writeheader()
         for row in history:
             writer.writerow(row)
-
-
-# ---------------------------------------------------------------------
-# Quick test: one GA run
-# ---------------------------------------------------------------------
 
 
 # =====================================================================
@@ -871,11 +861,6 @@ def save_grasp_history_csv(history, file_name):
             writer.writerow(row)
 
 
-# ---------------------------------------------------------------------
-# Quick test: one Reactive GRASP run
-# ---------------------------------------------------------------------
-
-
 # =====================================================================
 # SECTION 4: EXACT MIP MODEL SOLVED WITH HiGHS (TIME LIMIT 1 HOUR)
 # =====================================================================
@@ -1005,11 +990,6 @@ def save_solver_csv(result, file_name):
                + str(round(result["lower_bound"], 2)) + "," + str(round(result["gap_percent"], 4)) + ","
                + str(round(result["run_time"], 2)) + ",\"" + str(result["open_sites"]) + "\"\n")
     file.close()
-
-
-# ---------------------------------------------------------------------
-# Run only when this file is run directly
-# ---------------------------------------------------------------------
 
 
 # =====================================================================
@@ -1164,12 +1144,6 @@ def plot_grasp_convergence(history, title, file_name):
         current_values.append(row["after_local_search"])
     plot_convergence(iterations, best_values, current_values, "Iteration",
                      "Cost of the iteration (after local search)", title, file_name)
-
-
-# ---------------------------------------------------------------------
-# Run one GA and one GRASP (seed 1, the same runs as the iteration tables)
-# and draw their maps and convergence plots
-# ---------------------------------------------------------------------
 
 
 # =====================================================================
@@ -1356,11 +1330,6 @@ def print_summary(name, s):
     print("  Feasible runs              :", s["feasible_runs"], "/", NUM_RUNS)
 
 
-# ---------------------------------------------------------------------
-# Main: reference value, 20 runs of each heuristic, summary and gap
-# ---------------------------------------------------------------------
-
-
 # =====================================================================
 # SECTION 7: PARAMETER EXPERIMENTS (ABOUT -50% AND +50%)
 # =====================================================================
@@ -1416,11 +1385,6 @@ def plot_comparison(curves, labels, first_x, x_label, title, file_name):
     figure.tight_layout()
     figure.savefig(file_name, dpi=200)
     plt.close(figure)
-
-
-# ---------------------------------------------------------------------
-# Main
-# ---------------------------------------------------------------------
 
 
 # ---------------------------------------------------------------------
