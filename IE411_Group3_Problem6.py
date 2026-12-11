@@ -756,6 +756,13 @@ def update_alpha_probabilities(best_cost, sum_cost, times_used, power):
     return probabilities
 
 
+def site_numbers_of(assignment):
+    numbers = []
+    for j in range(len(assignment)):
+        numbers.append(assignment[j] + 1)
+    return numbers
+
+
 def open_sites_of(data, assignment):
     used = []
     for i in range(data["num_sites"]):
@@ -827,6 +834,7 @@ def run_grasp(data, max_iterations=MAX_ITERATIONS, no_improve_limit=NO_IMPROVE_L
             "p_0.25": round(probabilities[2], 4),
             "p_0.35": round(probabilities[3], 4),
             "new_best": new_best_text,
+            "assignment": str(site_numbers_of(assignment)),
         })
         if show and new_best:
             print("Iteration", iteration, "(alpha =", alpha, ") -> new best cost",
@@ -853,7 +861,7 @@ def run_grasp(data, max_iterations=MAX_ITERATIONS, no_improve_limit=NO_IMPROVE_L
 def save_grasp_history_csv(history, file_name):
     columns = ["iteration", "alpha", "construction_cost", "after_local_search",
                "best_so_far", "open_sites", "p_0.05", "p_0.15", "p_0.25", "p_0.35",
-               "new_best"]
+               "new_best", "assignment"]
     with open(file_name, "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=columns)
         writer.writeheader()
@@ -1193,6 +1201,7 @@ def run_ga_many(data, num_runs, population_size, mutation_rate, show_runs):
             "feasible": feasible,
             "found_at": first_time_best_found(result["history"], "generation"),
             "open_sites": open_sites,
+            "assignment": site_numbers_of(result["best_assignment"]),
             "curve": curve,
         })
         if show_runs:
@@ -1222,6 +1231,7 @@ def run_grasp_many(data, num_runs, update_every, power, show_runs):
             "feasible": feasible,
             "found_at": first_time_best_found(result["history"], "iteration"),
             "open_sites": result["open_sites"],
+            "assignment": site_numbers_of(result["best_assignment"]),
             "curve": curve,
         })
         if show_runs:
@@ -1286,7 +1296,7 @@ def summarize(rows, reference_value):
 # ---------------------------------------------------------------------
 def save_runs_csv(rows, counter_name, reference_value, file_name):
     file = open(file_name, "w")
-    file.write("run,seed,best_cost,gap_percent,run_time_s,feasible," + counter_name + "_best_found,open_sites\n")
+    file.write("run,seed,best_cost,gap_percent,run_time_s,feasible," + counter_name + "_best_found,open_sites,assignment\n")
     for k in range(len(rows)):
         row = rows[k]
         gap = 100.0 * (row["best_cost"] - reference_value) / reference_value
@@ -1294,7 +1304,8 @@ def save_runs_csv(rows, counter_name, reference_value, file_name):
                    + str(round(row["best_cost"], 2)) + "," + str(round(gap, 4)) + ","
                    + str(round(row["run_time"], 3)) + "," + str(row["feasible"]) + ","
                    + str(row["found_at"]) + ",\""
-                   + str(row["open_sites"]) + "\"\n")
+                   + str(row["open_sites"]) + "\",\""
+                   + str(row["assignment"]) + "\"\n")
     file.close()
 
 

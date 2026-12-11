@@ -1,201 +1,201 @@
 method,parameter_changed,level,value,run,seed,best_cost,run_time_s,feasible,best_found_at
-GA,none (given values),given,"all given values",1,1,763204.0,2.203,True,152
-GA,none (given values),given,"all given values",2,2,763204.0,2.204,True,56
-GA,none (given values),given,"all given values",3,3,766246.8,2.179,True,36
-GA,none (given values),given,"all given values",4,4,763204.0,2.178,True,75
-GA,none (given values),given,"all given values",5,5,765152.0,2.15,True,158
-GA,none (given values),given,"all given values",6,6,763204.0,2.181,True,210
-GA,none (given values),given,"all given values",7,7,765152.0,2.146,True,279
-GA,none (given values),given,"all given values",8,8,765965.6,2.173,True,127
-GA,none (given values),given,"all given values",9,9,765152.0,2.158,True,95
-GA,none (given values),given,"all given values",10,10,763204.0,2.148,True,212
-GA,none (given values),given,"all given values",11,11,763204.0,2.179,True,37
-GA,none (given values),given,"all given values",12,12,763204.0,2.171,True,114
-GA,none (given values),given,"all given values",13,13,765152.0,2.132,True,75
-GA,none (given values),given,"all given values",14,14,765152.0,2.13,True,143
-GA,none (given values),given,"all given values",15,15,764017.6,2.182,True,87
-GA,none (given values),given,"all given values",16,16,763204.0,2.158,True,108
-GA,none (given values),given,"all given values",17,17,765152.0,2.158,True,177
-GA,none (given values),given,"all given values",18,18,765152.0,2.16,True,233
-GA,none (given values),given,"all given values",19,19,765152.0,2.184,True,141
-GA,none (given values),given,"all given values",20,20,763204.0,2.198,True,94
-GA,Population size,low (-50%),"30",1,1,765152.0,1.038,True,224
-GA,Population size,low (-50%),"30",2,2,763204.0,1.049,True,263
-GA,Population size,low (-50%),"30",3,3,768410.8,1.021,True,140
-GA,Population size,low (-50%),"30",4,4,765152.0,1.003,True,64
-GA,Population size,low (-50%),"30",5,5,767610.4,1.027,True,99
-GA,Population size,low (-50%),"30",6,6,763204.0,1.05,True,273
-GA,Population size,low (-50%),"30",7,7,763204.0,1.036,True,62
-GA,Population size,low (-50%),"30",8,8,763204.0,1.052,True,115
-GA,Population size,low (-50%),"30",9,9,765152.0,1.014,True,197
-GA,Population size,low (-50%),"30",10,10,765152.0,1.008,True,224
-GA,Population size,low (-50%),"30",11,11,763204.0,1.052,True,10
-GA,Population size,low (-50%),"30",12,12,763204.0,1.048,True,87
-GA,Population size,low (-50%),"30",13,13,763204.0,1.022,True,104
-GA,Population size,low (-50%),"30",14,14,763204.0,1.035,True,177
-GA,Population size,low (-50%),"30",15,15,765965.6,1.026,True,155
-GA,Population size,low (-50%),"30",16,16,763204.0,1.033,True,103
-GA,Population size,low (-50%),"30",17,17,763204.0,1.041,True,175
-GA,Population size,low (-50%),"30",18,18,763204.0,1.04,True,14
-GA,Population size,low (-50%),"30",19,19,763204.0,1.047,True,97
-GA,Population size,low (-50%),"30",20,20,763204.0,1.039,True,60
-GA,Population size,high (+50%),"90",1,1,763204.0,3.323,True,57
-GA,Population size,high (+50%),"90",2,2,763204.0,3.258,True,83
-GA,Population size,high (+50%),"90",3,3,763204.0,3.329,True,120
-GA,Population size,high (+50%),"90",4,4,763204.0,3.276,True,135
-GA,Population size,high (+50%),"90",5,5,765152.0,3.299,True,128
-GA,Population size,high (+50%),"90",6,6,765152.0,3.252,True,69
-GA,Population size,high (+50%),"90",7,7,765965.6,3.259,True,43
-GA,Population size,high (+50%),"90",8,8,765152.0,3.274,True,85
-GA,Population size,high (+50%),"90",9,9,766246.8,3.294,True,68
-GA,Population size,high (+50%),"90",10,10,763204.0,3.3,True,80
-GA,Population size,high (+50%),"90",11,11,765152.0,3.269,True,145
-GA,Population size,high (+50%),"90",12,12,765152.0,3.275,True,63
-GA,Population size,high (+50%),"90",13,13,765152.0,3.25,True,64
-GA,Population size,high (+50%),"90",14,14,764017.6,3.304,True,101
-GA,Population size,high (+50%),"90",15,15,765965.6,3.293,True,25
-GA,Population size,high (+50%),"90",16,16,765152.0,3.269,True,60
-GA,Population size,high (+50%),"90",17,17,763204.0,3.314,True,55
-GA,Population size,high (+50%),"90",18,18,765152.0,3.279,True,119
-GA,Population size,high (+50%),"90",19,19,765152.0,3.29,True,86
-GA,Population size,high (+50%),"90",20,20,767610.4,3.341,True,135
-GA,Mutation rate,low (-50%),"0.02",1,1,765152.0,2.06,True,172
-GA,Mutation rate,low (-50%),"0.02",2,2,763204.0,2.072,True,39
-GA,Mutation rate,low (-50%),"0.02",3,3,763204.0,2.032,True,227
-GA,Mutation rate,low (-50%),"0.02",4,4,763204.0,2.033,True,105
-GA,Mutation rate,low (-50%),"0.02",5,5,763204.0,2.071,True,182
-GA,Mutation rate,low (-50%),"0.02",6,6,766246.8,2.065,True,140
-GA,Mutation rate,low (-50%),"0.02",7,7,763204.0,2.087,True,50
-GA,Mutation rate,low (-50%),"0.02",8,8,765152.0,2.028,True,114
-GA,Mutation rate,low (-50%),"0.02",9,9,765152.0,2.027,True,31
-GA,Mutation rate,low (-50%),"0.02",10,10,763204.0,2.049,True,127
-GA,Mutation rate,low (-50%),"0.02",11,11,763204.0,2.068,True,114
-GA,Mutation rate,low (-50%),"0.02",12,12,765152.0,2.018,True,120
-GA,Mutation rate,low (-50%),"0.02",13,13,765152.0,2.041,True,22
-GA,Mutation rate,low (-50%),"0.02",14,14,763204.0,2.044,True,97
-GA,Mutation rate,low (-50%),"0.02",15,15,763204.0,2.068,True,103
-GA,Mutation rate,low (-50%),"0.02",16,16,763204.0,2.02,True,109
-GA,Mutation rate,low (-50%),"0.02",17,17,765152.0,2.019,True,199
-GA,Mutation rate,low (-50%),"0.02",18,18,763204.0,2.099,True,31
-GA,Mutation rate,low (-50%),"0.02",19,19,763204.0,2.057,True,64
-GA,Mutation rate,low (-50%),"0.02",20,20,765152.0,2.005,True,19
-GA,Mutation rate,high (+50%),"0.06",1,1,763204.0,2.223,True,151
-GA,Mutation rate,high (+50%),"0.06",2,2,764017.6,2.204,True,127
-GA,Mutation rate,high (+50%),"0.06",3,3,763204.0,2.196,True,167
-GA,Mutation rate,high (+50%),"0.06",4,4,766246.8,2.178,True,229
-GA,Mutation rate,high (+50%),"0.06",5,5,763204.0,2.211,True,277
-GA,Mutation rate,high (+50%),"0.06",6,6,763204.0,2.243,True,193
-GA,Mutation rate,high (+50%),"0.06",7,7,765965.6,2.214,True,189
-GA,Mutation rate,high (+50%),"0.06",8,8,767610.4,2.233,True,78
-GA,Mutation rate,high (+50%),"0.06",9,9,763204.0,2.231,True,173
-GA,Mutation rate,high (+50%),"0.06",10,10,766246.8,2.227,True,195
-GA,Mutation rate,high (+50%),"0.06",11,11,763204.0,2.224,True,134
-GA,Mutation rate,high (+50%),"0.06",12,12,764017.6,2.248,True,41
-GA,Mutation rate,high (+50%),"0.06",13,13,768410.8,2.207,True,96
-GA,Mutation rate,high (+50%),"0.06",14,14,763204.0,2.236,True,196
-GA,Mutation rate,high (+50%),"0.06",15,15,766246.8,2.204,True,98
-GA,Mutation rate,high (+50%),"0.06",16,16,763204.0,2.185,True,128
-GA,Mutation rate,high (+50%),"0.06",17,17,765152.0,2.202,True,96
-GA,Mutation rate,high (+50%),"0.06",18,18,765965.6,2.23,True,232
-GA,Mutation rate,high (+50%),"0.06",19,19,768410.8,2.175,True,91
-GA,Mutation rate,high (+50%),"0.06",20,20,768410.8,2.212,True,134
-GRASP,none (given values),given,"all given values",1,1,761795.6,3.869,True,87
-GRASP,none (given values),given,"all given values",2,2,761795.6,2.185,True,26
-GRASP,none (given values),given,"all given values",3,3,761795.6,2.587,True,38
-GRASP,none (given values),given,"all given values",4,4,765152.0,3.131,True,63
-GRASP,none (given values),given,"all given values",5,5,761795.6,1.842,True,15
-GRASP,none (given values),given,"all given values",6,6,775714.8,1.953,True,19
-GRASP,none (given values),given,"all given values",7,7,761795.6,2.147,True,22
-GRASP,none (given values),given,"all given values",8,8,761795.6,2.197,True,31
-GRASP,none (given values),given,"all given values",9,9,774130.8,2.419,True,41
-GRASP,none (given values),given,"all given values",10,10,761795.6,2.215,True,24
-GRASP,none (given values),given,"all given values",11,11,761795.6,2.985,True,55
-GRASP,none (given values),given,"all given values",12,12,765152.0,2.946,True,55
-GRASP,none (given values),given,"all given values",13,13,761795.6,2.402,True,39
-GRASP,none (given values),given,"all given values",14,14,761795.6,2.333,True,33
-GRASP,none (given values),given,"all given values",15,15,761795.6,3.072,True,55
-GRASP,none (given values),given,"all given values",16,16,765152.0,2.397,True,31
-GRASP,none (given values),given,"all given values",17,17,761795.6,1.61,True,7
-GRASP,none (given values),given,"all given values",18,18,761795.6,2.263,True,34
-GRASP,none (given values),given,"all given values",19,19,761795.6,3.137,True,55
-GRASP,none (given values),given,"all given values",20,20,761795.6,1.479,True,5
-GRASP,Alpha update period,low (-50%),"13",1,1,761795.6,2.135,True,25
-GRASP,Alpha update period,low (-50%),"13",2,2,761795.6,1.926,True,14
-GRASP,Alpha update period,low (-50%),"13",3,3,761795.6,2.026,True,19
-GRASP,Alpha update period,low (-50%),"13",4,4,780326.8,2.367,True,32
-GRASP,Alpha update period,low (-50%),"13",5,5,761795.6,1.927,True,15
-GRASP,Alpha update period,low (-50%),"13",6,6,761795.6,3.102,True,52
-GRASP,Alpha update period,low (-50%),"13",7,7,761795.6,1.951,True,14
-GRASP,Alpha update period,low (-50%),"13",8,8,761795.6,2.529,True,37
-GRASP,Alpha update period,low (-50%),"13",9,9,761795.6,3.248,True,61
-GRASP,Alpha update period,low (-50%),"13",10,10,761795.6,2.342,True,32
-GRASP,Alpha update period,low (-50%),"13",11,11,768410.8,2.503,True,34
-GRASP,Alpha update period,low (-50%),"13",12,12,761795.6,2.162,True,25
-GRASP,Alpha update period,low (-50%),"13",13,13,761795.6,3.108,True,53
-GRASP,Alpha update period,low (-50%),"13",14,14,761795.6,4.109,True,90
-GRASP,Alpha update period,low (-50%),"13",15,15,761795.6,2.595,True,38
-GRASP,Alpha update period,low (-50%),"13",16,16,761795.6,3.299,True,65
-GRASP,Alpha update period,low (-50%),"13",17,17,761795.6,1.597,True,7
-GRASP,Alpha update period,low (-50%),"13",18,18,761795.6,4.168,True,92
-GRASP,Alpha update period,low (-50%),"13",19,19,761795.6,3.028,True,54
-GRASP,Alpha update period,low (-50%),"13",20,20,761795.6,1.569,True,5
-GRASP,Alpha update period,high (+50%),"38",1,1,761795.6,3.173,True,65
-GRASP,Alpha update period,high (+50%),"38",2,2,761795.6,2.168,True,26
-GRASP,Alpha update period,high (+50%),"38",3,3,761795.6,3.478,True,72
-GRASP,Alpha update period,high (+50%),"38",4,4,775714.8,2.88,True,58
-GRASP,Alpha update period,high (+50%),"38",5,5,761795.6,1.875,True,15
-GRASP,Alpha update period,high (+50%),"38",6,6,761795.6,2.397,True,37
-GRASP,Alpha update period,high (+50%),"38",7,7,761795.6,2.124,True,22
-GRASP,Alpha update period,high (+50%),"38",8,8,763379.6,2.941,True,55
-GRASP,Alpha update period,high (+50%),"38",9,9,765152.0,4.088,True,121
-GRASP,Alpha update period,high (+50%),"38",10,10,761795.6,1.989,True,24
-GRASP,Alpha update period,high (+50%),"38",11,11,761795.6,2.84,True,54
-GRASP,Alpha update period,high (+50%),"38",12,12,765152.0,2.928,True,53
-GRASP,Alpha update period,high (+50%),"38",13,13,761795.6,2.508,True,41
-GRASP,Alpha update period,high (+50%),"38",14,14,761795.6,2.942,True,59
-GRASP,Alpha update period,high (+50%),"38",15,15,761795.6,2.497,True,39
-GRASP,Alpha update period,high (+50%),"38",16,16,761795.6,2.583,True,44
-GRASP,Alpha update period,high (+50%),"38",17,17,761795.6,1.569,True,7
-GRASP,Alpha update period,high (+50%),"38",18,18,761795.6,2.713,True,47
-GRASP,Alpha update period,high (+50%),"38",19,19,761795.6,3.135,True,54
-GRASP,Alpha update period,high (+50%),"38",20,20,761795.6,1.472,True,5
-GRASP,Power,low (-50%),"4",1,1,782985.6,2.043,True,31
-GRASP,Power,low (-50%),"4",2,2,761795.6,2.264,True,26
-GRASP,Power,low (-50%),"4",3,3,761795.6,2.66,True,53
-GRASP,Power,low (-50%),"4",4,4,765152.0,2.101,True,29
-GRASP,Power,low (-50%),"4",5,5,761795.6,1.698,True,15
-GRASP,Power,low (-50%),"4",6,6,761795.6,3.193,True,63
-GRASP,Power,low (-50%),"4",7,7,761795.6,1.919,True,22
-GRASP,Power,low (-50%),"4",8,8,761795.6,2.116,True,31
-GRASP,Power,low (-50%),"4",9,9,765152.0,3.067,True,73
-GRASP,Power,low (-50%),"4",10,10,761795.6,2.03,True,24
-GRASP,Power,low (-50%),"4",11,11,761795.6,2.975,True,58
-GRASP,Power,low (-50%),"4",12,12,768410.8,1.488,True,6
-GRASP,Power,low (-50%),"4",13,13,765152.0,1.537,True,11
-GRASP,Power,low (-50%),"4",14,14,761795.6,2.051,True,33
-GRASP,Power,low (-50%),"4",15,15,765152.0,2.473,True,41
-GRASP,Power,low (-50%),"4",16,16,761795.6,2.5,True,37
-GRASP,Power,low (-50%),"4",17,17,761795.6,1.508,True,7
-GRASP,Power,low (-50%),"4",18,18,761795.6,4.05,True,124
-GRASP,Power,low (-50%),"4",19,19,774130.8,2.949,True,51
-GRASP,Power,low (-50%),"4",20,20,761795.6,1.514,True,5
-GRASP,Power,high (+50%),"12",1,1,761795.6,3.838,True,75
-GRASP,Power,high (+50%),"12",2,2,761795.6,2.177,True,26
-GRASP,Power,high (+50%),"12",3,3,774130.8,2.733,True,46
-GRASP,Power,high (+50%),"12",4,4,761795.6,2.429,True,32
-GRASP,Power,high (+50%),"12",5,5,761795.6,1.953,True,15
-GRASP,Power,high (+50%),"12",6,6,761795.6,3.345,True,62
-GRASP,Power,high (+50%),"12",7,7,761795.6,2.269,True,22
-GRASP,Power,high (+50%),"12",8,8,761795.6,3.929,True,90
-GRASP,Power,high (+50%),"12",9,9,761795.6,3.076,True,60
-GRASP,Power,high (+50%),"12",10,10,761795.6,2.085,True,24
-GRASP,Power,high (+50%),"12",11,11,761795.6,3.871,True,78
-GRASP,Power,high (+50%),"12",12,12,765152.0,3.116,True,52
-GRASP,Power,high (+50%),"12",13,13,761795.6,2.778,True,45
-GRASP,Power,high (+50%),"12",14,14,761795.6,2.664,True,44
-GRASP,Power,high (+50%),"12",15,15,761795.6,4.401,True,106
-GRASP,Power,high (+50%),"12",16,16,765152.0,2.368,True,29
-GRASP,Power,high (+50%),"12",17,17,761795.6,1.581,True,7
-GRASP,Power,high (+50%),"12",18,18,761795.6,4.115,True,92
-GRASP,Power,high (+50%),"12",19,19,765152.0,2.728,True,36
-GRASP,Power,high (+50%),"12",20,20,761795.6,1.522,True,5
+GA,none (given values),given,"all given values",1,1,763204.0,2.297,True,152
+GA,none (given values),given,"all given values",2,2,763204.0,2.257,True,56
+GA,none (given values),given,"all given values",3,3,766246.8,2.235,True,36
+GA,none (given values),given,"all given values",4,4,763204.0,2.221,True,75
+GA,none (given values),given,"all given values",5,5,765152.0,2.188,True,158
+GA,none (given values),given,"all given values",6,6,763204.0,2.216,True,210
+GA,none (given values),given,"all given values",7,7,765152.0,2.191,True,279
+GA,none (given values),given,"all given values",8,8,765965.6,2.168,True,127
+GA,none (given values),given,"all given values",9,9,765152.0,2.177,True,95
+GA,none (given values),given,"all given values",10,10,763204.0,2.194,True,212
+GA,none (given values),given,"all given values",11,11,763204.0,2.206,True,37
+GA,none (given values),given,"all given values",12,12,763204.0,2.215,True,114
+GA,none (given values),given,"all given values",13,13,765152.0,2.186,True,75
+GA,none (given values),given,"all given values",14,14,765152.0,2.17,True,143
+GA,none (given values),given,"all given values",15,15,764017.6,2.232,True,87
+GA,none (given values),given,"all given values",16,16,763204.0,2.198,True,108
+GA,none (given values),given,"all given values",17,17,765152.0,2.191,True,177
+GA,none (given values),given,"all given values",18,18,765152.0,2.207,True,233
+GA,none (given values),given,"all given values",19,19,765152.0,2.214,True,141
+GA,none (given values),given,"all given values",20,20,763204.0,2.219,True,94
+GA,Population size,low (-50%),"30",1,1,765152.0,1.062,True,224
+GA,Population size,low (-50%),"30",2,2,763204.0,1.083,True,263
+GA,Population size,low (-50%),"30",3,3,768410.8,1.052,True,140
+GA,Population size,low (-50%),"30",4,4,765152.0,1.02,True,64
+GA,Population size,low (-50%),"30",5,5,767610.4,1.051,True,99
+GA,Population size,low (-50%),"30",6,6,763204.0,1.068,True,273
+GA,Population size,low (-50%),"30",7,7,763204.0,1.044,True,62
+GA,Population size,low (-50%),"30",8,8,763204.0,1.061,True,115
+GA,Population size,low (-50%),"30",9,9,765152.0,1.045,True,197
+GA,Population size,low (-50%),"30",10,10,765152.0,1.025,True,224
+GA,Population size,low (-50%),"30",11,11,763204.0,1.074,True,10
+GA,Population size,low (-50%),"30",12,12,763204.0,1.075,True,87
+GA,Population size,low (-50%),"30",13,13,763204.0,1.065,True,104
+GA,Population size,low (-50%),"30",14,14,763204.0,1.07,True,177
+GA,Population size,low (-50%),"30",15,15,765965.6,1.046,True,155
+GA,Population size,low (-50%),"30",16,16,763204.0,1.049,True,103
+GA,Population size,low (-50%),"30",17,17,763204.0,1.063,True,175
+GA,Population size,low (-50%),"30",18,18,763204.0,1.066,True,14
+GA,Population size,low (-50%),"30",19,19,763204.0,1.064,True,97
+GA,Population size,low (-50%),"30",20,20,763204.0,1.061,True,60
+GA,Population size,high (+50%),"90",1,1,763204.0,3.429,True,57
+GA,Population size,high (+50%),"90",2,2,763204.0,3.335,True,83
+GA,Population size,high (+50%),"90",3,3,763204.0,3.399,True,120
+GA,Population size,high (+50%),"90",4,4,763204.0,3.335,True,135
+GA,Population size,high (+50%),"90",5,5,765152.0,3.384,True,128
+GA,Population size,high (+50%),"90",6,6,765152.0,3.304,True,69
+GA,Population size,high (+50%),"90",7,7,765965.6,3.318,True,43
+GA,Population size,high (+50%),"90",8,8,765152.0,3.353,True,85
+GA,Population size,high (+50%),"90",9,9,766246.8,3.374,True,68
+GA,Population size,high (+50%),"90",10,10,763204.0,3.345,True,80
+GA,Population size,high (+50%),"90",11,11,765152.0,3.321,True,145
+GA,Population size,high (+50%),"90",12,12,765152.0,3.332,True,63
+GA,Population size,high (+50%),"90",13,13,765152.0,3.315,True,64
+GA,Population size,high (+50%),"90",14,14,764017.6,3.367,True,101
+GA,Population size,high (+50%),"90",15,15,765965.6,3.335,True,25
+GA,Population size,high (+50%),"90",16,16,765152.0,3.341,True,60
+GA,Population size,high (+50%),"90",17,17,763204.0,3.384,True,55
+GA,Population size,high (+50%),"90",18,18,765152.0,3.333,True,119
+GA,Population size,high (+50%),"90",19,19,765152.0,3.34,True,86
+GA,Population size,high (+50%),"90",20,20,767610.4,3.413,True,135
+GA,Mutation rate,low (-50%),"0.02",1,1,765152.0,2.117,True,172
+GA,Mutation rate,low (-50%),"0.02",2,2,763204.0,2.12,True,39
+GA,Mutation rate,low (-50%),"0.02",3,3,763204.0,2.065,True,227
+GA,Mutation rate,low (-50%),"0.02",4,4,763204.0,2.065,True,105
+GA,Mutation rate,low (-50%),"0.02",5,5,763204.0,2.109,True,182
+GA,Mutation rate,low (-50%),"0.02",6,6,766246.8,2.099,True,140
+GA,Mutation rate,low (-50%),"0.02",7,7,763204.0,2.139,True,50
+GA,Mutation rate,low (-50%),"0.02",8,8,765152.0,2.071,True,114
+GA,Mutation rate,low (-50%),"0.02",9,9,765152.0,2.071,True,31
+GA,Mutation rate,low (-50%),"0.02",10,10,763204.0,2.084,True,127
+GA,Mutation rate,low (-50%),"0.02",11,11,763204.0,2.111,True,114
+GA,Mutation rate,low (-50%),"0.02",12,12,765152.0,2.048,True,120
+GA,Mutation rate,low (-50%),"0.02",13,13,765152.0,2.073,True,22
+GA,Mutation rate,low (-50%),"0.02",14,14,763204.0,2.073,True,97
+GA,Mutation rate,low (-50%),"0.02",15,15,763204.0,2.118,True,103
+GA,Mutation rate,low (-50%),"0.02",16,16,763204.0,2.055,True,109
+GA,Mutation rate,low (-50%),"0.02",17,17,765152.0,2.049,True,199
+GA,Mutation rate,low (-50%),"0.02",18,18,763204.0,2.146,True,31
+GA,Mutation rate,low (-50%),"0.02",19,19,763204.0,2.096,True,64
+GA,Mutation rate,low (-50%),"0.02",20,20,765152.0,2.062,True,19
+GA,Mutation rate,high (+50%),"0.06",1,1,763204.0,2.27,True,151
+GA,Mutation rate,high (+50%),"0.06",2,2,764017.6,2.273,True,127
+GA,Mutation rate,high (+50%),"0.06",3,3,763204.0,2.256,True,167
+GA,Mutation rate,high (+50%),"0.06",4,4,766246.8,2.24,True,229
+GA,Mutation rate,high (+50%),"0.06",5,5,763204.0,2.297,True,277
+GA,Mutation rate,high (+50%),"0.06",6,6,763204.0,2.356,True,193
+GA,Mutation rate,high (+50%),"0.06",7,7,765965.6,2.287,True,189
+GA,Mutation rate,high (+50%),"0.06",8,8,767610.4,2.289,True,78
+GA,Mutation rate,high (+50%),"0.06",9,9,763204.0,2.279,True,173
+GA,Mutation rate,high (+50%),"0.06",10,10,766246.8,2.282,True,195
+GA,Mutation rate,high (+50%),"0.06",11,11,763204.0,2.307,True,134
+GA,Mutation rate,high (+50%),"0.06",12,12,764017.6,2.282,True,41
+GA,Mutation rate,high (+50%),"0.06",13,13,768410.8,2.254,True,96
+GA,Mutation rate,high (+50%),"0.06",14,14,763204.0,2.282,True,196
+GA,Mutation rate,high (+50%),"0.06",15,15,766246.8,2.245,True,98
+GA,Mutation rate,high (+50%),"0.06",16,16,763204.0,2.227,True,128
+GA,Mutation rate,high (+50%),"0.06",17,17,765152.0,2.239,True,96
+GA,Mutation rate,high (+50%),"0.06",18,18,765965.6,2.3,True,232
+GA,Mutation rate,high (+50%),"0.06",19,19,768410.8,2.221,True,91
+GA,Mutation rate,high (+50%),"0.06",20,20,768410.8,2.25,True,134
+GRASP,none (given values),given,"all given values",1,1,761795.6,3.898,True,87
+GRASP,none (given values),given,"all given values",2,2,761795.6,2.209,True,26
+GRASP,none (given values),given,"all given values",3,3,761795.6,2.623,True,38
+GRASP,none (given values),given,"all given values",4,4,765152.0,3.184,True,63
+GRASP,none (given values),given,"all given values",5,5,761795.6,1.874,True,15
+GRASP,none (given values),given,"all given values",6,6,775714.8,1.976,True,19
+GRASP,none (given values),given,"all given values",7,7,761795.6,2.191,True,22
+GRASP,none (given values),given,"all given values",8,8,761795.6,2.227,True,31
+GRASP,none (given values),given,"all given values",9,9,774130.8,2.452,True,41
+GRASP,none (given values),given,"all given values",10,10,761795.6,2.263,True,24
+GRASP,none (given values),given,"all given values",11,11,761795.6,3.025,True,55
+GRASP,none (given values),given,"all given values",12,12,765152.0,2.998,True,55
+GRASP,none (given values),given,"all given values",13,13,761795.6,2.441,True,39
+GRASP,none (given values),given,"all given values",14,14,761795.6,2.367,True,33
+GRASP,none (given values),given,"all given values",15,15,761795.6,3.115,True,55
+GRASP,none (given values),given,"all given values",16,16,765152.0,2.436,True,31
+GRASP,none (given values),given,"all given values",17,17,761795.6,1.646,True,7
+GRASP,none (given values),given,"all given values",18,18,761795.6,2.3,True,34
+GRASP,none (given values),given,"all given values",19,19,761795.6,3.188,True,55
+GRASP,none (given values),given,"all given values",20,20,761795.6,1.518,True,5
+GRASP,Alpha update period,low (-50%),"13",1,1,761795.6,2.187,True,25
+GRASP,Alpha update period,low (-50%),"13",2,2,761795.6,1.945,True,14
+GRASP,Alpha update period,low (-50%),"13",3,3,761795.6,2.068,True,19
+GRASP,Alpha update period,low (-50%),"13",4,4,780326.8,2.395,True,32
+GRASP,Alpha update period,low (-50%),"13",5,5,761795.6,1.959,True,15
+GRASP,Alpha update period,low (-50%),"13",6,6,761795.6,3.157,True,52
+GRASP,Alpha update period,low (-50%),"13",7,7,761795.6,1.977,True,14
+GRASP,Alpha update period,low (-50%),"13",8,8,761795.6,2.57,True,37
+GRASP,Alpha update period,low (-50%),"13",9,9,761795.6,3.326,True,61
+GRASP,Alpha update period,low (-50%),"13",10,10,761795.6,2.368,True,32
+GRASP,Alpha update period,low (-50%),"13",11,11,768410.8,2.554,True,34
+GRASP,Alpha update period,low (-50%),"13",12,12,761795.6,2.174,True,25
+GRASP,Alpha update period,low (-50%),"13",13,13,761795.6,3.146,True,53
+GRASP,Alpha update period,low (-50%),"13",14,14,761795.6,4.153,True,90
+GRASP,Alpha update period,low (-50%),"13",15,15,761795.6,2.63,True,38
+GRASP,Alpha update period,low (-50%),"13",16,16,761795.6,3.326,True,65
+GRASP,Alpha update period,low (-50%),"13",17,17,761795.6,1.63,True,7
+GRASP,Alpha update period,low (-50%),"13",18,18,761795.6,4.217,True,92
+GRASP,Alpha update period,low (-50%),"13",19,19,761795.6,3.071,True,54
+GRASP,Alpha update period,low (-50%),"13",20,20,761795.6,1.594,True,5
+GRASP,Alpha update period,high (+50%),"38",1,1,761795.6,3.241,True,65
+GRASP,Alpha update period,high (+50%),"38",2,2,761795.6,2.276,True,26
+GRASP,Alpha update period,high (+50%),"38",3,3,761795.6,3.557,True,72
+GRASP,Alpha update period,high (+50%),"38",4,4,775714.8,2.969,True,58
+GRASP,Alpha update period,high (+50%),"38",5,5,761795.6,1.934,True,15
+GRASP,Alpha update period,high (+50%),"38",6,6,761795.6,2.479,True,37
+GRASP,Alpha update period,high (+50%),"38",7,7,761795.6,2.209,True,22
+GRASP,Alpha update period,high (+50%),"38",8,8,763379.6,2.992,True,55
+GRASP,Alpha update period,high (+50%),"38",9,9,765152.0,4.893,True,121
+GRASP,Alpha update period,high (+50%),"38",10,10,761795.6,2.026,True,24
+GRASP,Alpha update period,high (+50%),"38",11,11,761795.6,2.876,True,54
+GRASP,Alpha update period,high (+50%),"38",12,12,765152.0,3.029,True,53
+GRASP,Alpha update period,high (+50%),"38",13,13,761795.6,2.548,True,41
+GRASP,Alpha update period,high (+50%),"38",14,14,761795.6,2.969,True,59
+GRASP,Alpha update period,high (+50%),"38",15,15,761795.6,2.517,True,39
+GRASP,Alpha update period,high (+50%),"38",16,16,761795.6,2.931,True,44
+GRASP,Alpha update period,high (+50%),"38",17,17,761795.6,2.025,True,7
+GRASP,Alpha update period,high (+50%),"38",18,18,761795.6,2.799,True,47
+GRASP,Alpha update period,high (+50%),"38",19,19,761795.6,3.167,True,54
+GRASP,Alpha update period,high (+50%),"38",20,20,761795.6,1.483,True,5
+GRASP,Power,low (-50%),"4",1,1,782985.6,2.061,True,31
+GRASP,Power,low (-50%),"4",2,2,761795.6,2.274,True,26
+GRASP,Power,low (-50%),"4",3,3,761795.6,2.683,True,53
+GRASP,Power,low (-50%),"4",4,4,765152.0,2.122,True,29
+GRASP,Power,low (-50%),"4",5,5,761795.6,1.719,True,15
+GRASP,Power,low (-50%),"4",6,6,761795.6,3.227,True,63
+GRASP,Power,low (-50%),"4",7,7,761795.6,1.946,True,22
+GRASP,Power,low (-50%),"4",8,8,761795.6,2.136,True,31
+GRASP,Power,low (-50%),"4",9,9,765152.0,3.093,True,73
+GRASP,Power,low (-50%),"4",10,10,761795.6,2.076,True,24
+GRASP,Power,low (-50%),"4",11,11,761795.6,3.012,True,58
+GRASP,Power,low (-50%),"4",12,12,768410.8,1.503,True,6
+GRASP,Power,low (-50%),"4",13,13,765152.0,1.559,True,11
+GRASP,Power,low (-50%),"4",14,14,761795.6,2.09,True,33
+GRASP,Power,low (-50%),"4",15,15,765152.0,2.504,True,41
+GRASP,Power,low (-50%),"4",16,16,761795.6,2.544,True,37
+GRASP,Power,low (-50%),"4",17,17,761795.6,1.528,True,7
+GRASP,Power,low (-50%),"4",18,18,761795.6,4.099,True,124
+GRASP,Power,low (-50%),"4",19,19,774130.8,3.006,True,51
+GRASP,Power,low (-50%),"4",20,20,761795.6,1.523,True,5
+GRASP,Power,high (+50%),"12",1,1,761795.6,3.884,True,75
+GRASP,Power,high (+50%),"12",2,2,761795.6,2.208,True,26
+GRASP,Power,high (+50%),"12",3,3,774130.8,2.766,True,46
+GRASP,Power,high (+50%),"12",4,4,761795.6,2.499,True,32
+GRASP,Power,high (+50%),"12",5,5,761795.6,1.984,True,15
+GRASP,Power,high (+50%),"12",6,6,761795.6,3.445,True,62
+GRASP,Power,high (+50%),"12",7,7,761795.6,2.326,True,22
+GRASP,Power,high (+50%),"12",8,8,761795.6,4.041,True,90
+GRASP,Power,high (+50%),"12",9,9,761795.6,3.151,True,60
+GRASP,Power,high (+50%),"12",10,10,761795.6,2.117,True,24
+GRASP,Power,high (+50%),"12",11,11,761795.6,3.933,True,78
+GRASP,Power,high (+50%),"12",12,12,765152.0,3.172,True,52
+GRASP,Power,high (+50%),"12",13,13,761795.6,2.831,True,45
+GRASP,Power,high (+50%),"12",14,14,761795.6,2.687,True,44
+GRASP,Power,high (+50%),"12",15,15,761795.6,4.464,True,106
+GRASP,Power,high (+50%),"12",16,16,765152.0,2.411,True,29
+GRASP,Power,high (+50%),"12",17,17,761795.6,1.614,True,7
+GRASP,Power,high (+50%),"12",18,18,761795.6,4.184,True,92
+GRASP,Power,high (+50%),"12",19,19,765152.0,2.764,True,36
+GRASP,Power,high (+50%),"12",20,20,761795.6,1.541,True,5
